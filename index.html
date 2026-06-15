@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Alvi Syahrin</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:white;
+        }
+
+        .container{
+            width:90%;
+            max-width:1100px;
+            margin:auto;
+        }
+
+        header{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:25px 0;
+        }
+
+        .logo{
+            font-size:28px;
+            font-weight:bold;
+            color:#38bdf8;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:white;
+            margin-left:20px;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#38bdf8;
+        }
+
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            flex-wrap:wrap;
+            min-height:80vh;
+        }
+
+        .hero-text{
+            flex:1;
+            min-width:300px;
+        }
+
+        .hero-text h1{
+            font-size:50px;
+        }
+
+        .hero-text span{
+            color:#38bdf8;
+        }
+
+        .hero-text h3{
+            margin-top:10px;
+            color:#94a3b8;
+        }
+
+        .hero-text p{
+            margin-top:20px;
+            line-height:1.8;
+            color:#cbd5e1;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:25px;
+            padding:12px 25px;
+            background:#38bdf8;
+            color:#0f172a;
+            text-decoration:none;
+            border-radius:8px;
+            font-weight:bold;
+        }
+
+        .hero-image{
+            flex:1;
+            display:flex;
+            justify-content:center;
+            min-width:300px;
+            margin-top:30px;
+        }
+
+        .photo-box{
+            width:280px;
+            height:280px;
+            border:3px dashed #38bdf8;
+            border-radius:20px;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:#94a3b8;
+            text-align:center;
+            padding:20px;
+            background:#1e293b;
+        }
+
+        section{
+            margin:60px 0;
+        }
+
+        h2{
+            color:#38bdf8;
+            margin-bottom:20px;
+        }
+
+        .card-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#1e293b;
+            padding:20px;
+            border-radius:15px;
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        footer{
+            text-align:center;
+            padding:30px;
+            color:#94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">PORTOFOLIO</div>
+
+            <nav>
+                <a href="#tentang">Tentang</a>
+                <a href="#skill">Skill</a>
+                <a href="#proyek">Proyek</a>
+                <a href="#kontak">Kontak</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+
+            <div class="hero-text">
+                <h1>Halo, Saya <span>Alvi Syahrin</span></h1>
+                <h3>Mahasiswa Informatika</h3>
+
+                <p>
+                    Saya memiliki minat di bidang teknologi informasi,
+                    pemrograman, jaringan komputer, dan pengembangan aplikasi.
+                    Saya senang mempelajari teknologi baru serta membangun
+                    solusi digital yang bermanfaat.
+                </p>
+
+                <a href="#" class="btn">Lihat Portofolio</a>
+            </div>
+
+            <div class="hero-image">
+                <div class="photo-box" id="photoBox">
+                    <img id="photoPreview" src="foto.jpg" alt="Foto Anda" style="display:block; max-width:100%; max-height:100%; border-radius:20px;">
+                    <div id="photoPlaceholder" style="display:none;">
+                        <h3>📷 FOTO ANDA</h3>
+                        <p>Silakan pilih foto pribadi Anda di bawah.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align:center; width:100%; margin-top:20px; display:none;">
+                <label for="photoInput" class="btn" style="cursor:pointer;">Pilih Foto</label>
+                <input type="file" id="photoInput" accept="image/*" style="display:none;">
+            </div>
+
+        </section>
+
+        <section id="tentang">
+            <h2>Tentang Saya</h2>
+
+            <div class="card">
+                Saya adalah mahasiswa Informatika yang memiliki ketertarikan
+                pada pengembangan website, aplikasi, jaringan komputer,
+                serta teknologi digital. Saya terus belajar untuk meningkatkan
+                kemampuan teknis dan pengalaman dalam dunia IT.
+            </div>
+        </section>
+
+        <section id="skill">
+            <h2>Keahlian</h2>
+
+            <div class="card-container">
+                <div class="card">
+                    <h3>💻 Pemrograman</h3>
+                    <p>HTML, CSS, JavaScript, PHP, Python.</p>
+                </div>
+
+                <div class="card">
+                    <h3>🌐 Jaringan Komputer</h3>
+                    <p>Mikrotik, Winbox, Konfigurasi Jaringan.</p>
+                </div>
+
+                <div class="card">
+                    <h3>📱 Pengembangan Aplikasi</h3>
+                    <p>Perancangan dan implementasi aplikasi berbasis web.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyek">
+            <h2>Proyek</h2>
+
+            <div class="card-container">
+                <div class="card">
+                    <h3>Sistem Informasi</h3>
+                    <p>Membangun aplikasi berbasis web untuk pengelolaan data.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Topologi Jaringan</h3>
+                    <p>Perancangan dan konfigurasi jaringan menggunakan Mikrotik.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Aplikasi Terdistribusi</h3>
+                    <p>Perancangan sistem aplikasi dengan konsep terdistribusi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak">
+            <h2>Kontak</h2>
+
+            <div class="card">
+                <p>📧 Email : alvisyahrin@gmail.com</p>
+                <br>
+                <p>📱 WhatsApp : +6281365905535</p>
+                <br>
+                <p>🌍 Alamat : Indonesia</p>
+            </div>
+        </section>
+
+        <footer>
+            © 2026 | Portofolio Alvi Syahrin | Informatika
+        </footer>
+
+    </div>
+
+    <script>
+        const photoInput = document.getElementById('photoInput');
+        const photoPreview = document.getElementById('photoPreview');
+        const photoPlaceholder = document.getElementById('photoPlaceholder');
+
+        photoInput.addEventListener('change', (event) => {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = () => {
+                photoPreview.src = reader.result;
+                photoPreview.style.display = 'block';
+                photoPlaceholder.style.display = 'none';
+            };
+            reader.readAsDataURL(file);
+        });
+    </script>
+
+</body>
+</html>
